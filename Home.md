@@ -113,3 +113,40 @@ LOG_FILE location directory is a directory where located "main". So you need to 
 | -a  | Add/replace authentication data              |
 
 By default application renew certificates. So for the first time you should run application with argument "-n".
+
+## Problem of expired certificate 30.09.21
+### Windows
+There is no problem with Windows, but if you experiance such a problem then you must to update root certificate of Certificate Authority.
+
+Download certificate: http://x1.i.lencr.org/
+
+Open certificate and click "Install certificate":
+* Storage location: local computer
+* Certificate storage: auto select store based on certificate type
+
+Reboot computer.
+
+### MacOS
+#### Method 1:
+Check MacOS version. Last version is Bug Sur 11.6. If your version older then just update operation system. It will help in 80% of ceases.
+
+#### Method 2:
+If the update did not help, then you should try to update the root certificate of the certification authority.
+
+Download certificate: http://x1.i.lencr.org/
+
+Open “Keychain” and drag and drop it into “System”.
+
+In “System” find certificate “ISG Root X1” and double click on it. Open menu “Trust” and in “Certificate usage options” select “Always Trust”.
+
+### Linux
+#### Method 1:
+Just update system or package ca-certificates.
+
+#### Method 2:
+If there is no update, then you must remove “DST Root CA X3” in certificate chain:
+```
+trust dump --filter "pkcs11:id=%c4%a7%b1%a4%7b%2c%71%fa%db%e1%4b%90%75%ff%c4%15%60%85%89%10" | openssl x509 | sudo tee /etc/pki/ca-trust/source/blacklist/DST-Root-CA-X3.pem
+
+update-ca-trust extract
+```
