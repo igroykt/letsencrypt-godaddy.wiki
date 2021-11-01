@@ -118,7 +118,7 @@ By default application renew certificates. So for the first time you should run 
 ### Windows
 There is no problem with Windows, but if you experiance such a problem then you must to update root certificate of Certificate Authority.
 
-Download certificate: http://x1.i.lencr.org/
+Download certificate: https://letsencrypt.org/certs/isrgrootx1.pem and https://letsencrypt.org/certs/lets-encrypt-r3.pem
 
 Open certificate and click "Install certificate":
 * Storage location: local computer
@@ -133,7 +133,7 @@ Check MacOS version. Last version is Bug Sur 11.6. If your version older then ju
 #### Method 2:
 If the update did not help, then you should try to update the root certificate of the certification authority.
 
-Download certificate: http://x1.i.lencr.org/
+Download certificate: https://letsencrypt.org/certs/isrgrootx1.pem and https://letsencrypt.org/certs/lets-encrypt-r3.pem
 
 Open “Keychain” and drag and drop it into “System”.
 
