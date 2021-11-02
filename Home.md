@@ -5,16 +5,16 @@
 ### Configuration
 **[GENERAL]**
 
-| Function      | Description                                                            | Default value                            |
-|---------------|------------------------------------------------------------------------|------------------------------------------|
-| ZONE          | Domains list (comma separated            )                             | None                                     |
-| ADMIN_EMAIL   | certbot administrator E-mail                                           | None                                     |
-| DNS_SERVER    | DNS servers list (comma separated)                                     | 8.8.8.8                                  |
-| TTL           | TTL of TXT records                                                     | 600                                      |
-| SLEEP         | Wait for DNS zones update (in seconds)                                 | 120                                      |
-| LE_CONFIG_DIR | Path to store configurations and certificates                          | c:\\\\letsencrypt                        |
-| CERTBOT       | Path to certbot                                                        | c:\\\\certbot\\\\bin\\\\certbot.exe      |
-| LE_LOG        | Path to certbot log                                                    | c:\\\\certbot\\\\log\\\\letsencrypt.log  |
+| Function      | Description                                                            | Default value                         |
+|---------------|------------------------------------------------------------------------|---------------------------------------|
+| ZONE          | Domains list (comma separated            )                             | None                                  |
+| ADMIN_EMAIL   | certbot administrator E-mail                                           | None                                  |
+| DNS_SERVER    | DNS servers list (comma separated)                                     | 8.8.8.8                               |
+| TTL           | TTL of TXT records                                                     | 600                                   |
+| SLEEP         | Wait for DNS zones update (in seconds)                                 | 120                                   |
+| LE_CONFIG_DIR | Path to store configurations and certificates                          | /etc/letsencrypt                      |
+| CERTBOT       | Path to certbot                                                        | /usr/local/bin/certbot                |
+| LE_LOG        | Path to certbot log                                                    | /var/log/letsencrypt/letsencrypt.log  |
 
 LE_CONFIG_DIR useful when you need http challenge for some resources. In that case for dns challenge you can specify path like /etc/letsencrypt-dns.
 
